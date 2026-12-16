@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Сайт-визитка</title>
+  <title>Сайт-визитка — Амир Бикбулатов</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="header">
     <div class="container header-inner">
-      <a href="#hero" class="logo">Визитка</a>
+      <a href="#hero" class="logo">портфолио<span>.</span></a>
       <nav aria-label="Основная навигация">
         <ul class="nav-list">
           <li><a href="#hero">Главная</a></li>
@@ -23,51 +23,101 @@
   </header>
 
   <main>
+    <!-- Главный экран -->
     <section id="hero" class="hero">
-      <div class="container">
-        <h1>Амир</h1>
-        <p class="positioning">Начинающий веб-разработчик. Делаю аккуратные и адаптивные сайты.</p>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="badge">Открыт к новым знаниям</span>
+          <h1>Привет! Я <span class="accent">Амир</span>.<br>Начинающий веб-разработчик.</h1>
+          <p class="positioning">
+            Изучаю создание современных сайтов, превращаю идеи в понятные и удобные цифровые решения.
+          </p>
+          <div class="hero-actions">
+            <a href="#contacts" class="btn">Мои контакты</a>
+            <a href="#about" class="link-arrow">Узнать обо мне ↓</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="card-top">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="card-title">my-profile.html</span>
+          </div>
+          <pre class="code">
+<span class="ln">01</span> &lt;html lang="ru"&gt;
+<span class="ln">02</span>   &lt;h1&gt;
+<span class="ln">03</span>     Мой путь в IT
+<span class="ln">04</span>   &lt;/h1&gt;
+<span class="ln">05</span> &lt;/html&gt;</pre>
+        </div>
       </div>
     </section>
 
+    <!-- О себе + фото -->
     <section id="about" class="about">
       <div class="container about-inner">
         <div class="about-photo">
-          <img src="c:\Users\toma1\Downloads\5262743386685385202.jpg" alt="Фотография владельца сайта-визитки">
+          <img src="images/avatar.jpg" alt="Фотография владельца сайта-визитки Томатика">
         </div>
         <div class="about-text">
           <h2>О себе</h2>
           <p>
-            Учусь в сфере информационных технологий и развиваюсь в веб-разработке.
-            Мне нравится превращать идеи в удобные интерфейсы и следить за тем,
-            чтобы сайт одинаково хорошо выглядел на компьютере и телефоне.
-            В свободное время изучаю вёрстку, читаю документацию и практикуюсь
-            на небольших проектах. Сейчас осваиваю семантический HTML, CSS и Git.
+            Я учусь в сфере информационных технологий и постепенно погружаюсь в веб-разработку.
+            Мне нравится превращать идеи в аккуратные и понятные интерфейсы, а также следить за тем,
+            чтобы сайт одинаково хорошо выглядел на компьютере и смартфоне.
+          </p>
+          <p>
+            В свободное время читаю документацию, разбираю чужие проекты и практикуюсь на небольших
+            работах. Сейчас уверенно осваиваю семантический HTML, CSS и систему контроля версий Git.
           </p>
         </div>
       </div>
     </section>
 
+    <!-- Навыки -->
     <section id="skills" class="skills">
       <div class="container">
         <h2>Навыки</h2>
-        <ul class="skills-list">
-          <li>HTML5 и семантическая вёрстка</li>
-          <li>CSS3: Flexbox и Grid</li>
-          <li>Адаптивная вёрстка</li>
-          <li>Основы JavaScript</li>
-          <li>Git и GitHub Pages</li>
-        </ul>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>HTML5</h3>
+            <p>Семантическая структура и доступная разметка.</p>
+          </article>
+          <article class="skill-card">
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid, адаптивная вёрстка и медиазапросы.</p>
+          </article>
+          <article class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Базовые знания синтаксиса и работа с DOM.</p>
+          </article>
+          <article class="skill-card">
+            <h3>Git & GitHub</h3>
+            <p>Ведение истории изменений и публикация на GitHub Pages.</p>
+          </article>
+        </div>
       </div>
     </section>
 
+    <!-- Контакты -->
     <section id="contacts" class="contacts">
       <div class="container">
         <h2>Контакты</h2>
         <ul class="contacts-list">
-          <li>Email: <a href="mailto:example@example.com">example@example.com</a></li>
-          <li>GitHub: <a href="https://github.com/tomatik02" target="_blank" rel="noopener">github.com/tomatik02</a></li>
-          <li>Telegram: <a href="https://t.me/tomatik02" target="_blank" rel="noopener">@tomatik02</a></li>
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:example@example.com">example@example.com</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/tomatik02" target="_blank" rel="noopener">github.com/tomatik02</a>
+          </li>
+          <li>
+            <span class="contact-label">Telegram</span>
+            <a href="https://t.me/tomatik02" target="_blank" rel="noopener">@tomatik02</a>
+          </li>
         </ul>
       </div>
     </section>
@@ -75,7 +125,7 @@
 
   <footer class="footer">
     <div class="container">
-      <p>© 2026 Сайт-визитка</p>
+      <p>© 2026 Сайт-визитка. Сделано с любовью к вёрстке.</p>
     </div>
   </footer>
 
