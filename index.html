@@ -1,103 +1,83 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Сайт-визитка начинающего веб-разработчика. Обо мне, навыки и контакты.">
-  <title>Сайт-визитка — Ваше имя</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сайт-визитка</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
+
+  <header class="header">
     <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="На главную">портфолио<span>.</span></a>
-      <nav class="navigation" aria-label="Основная навигация">
-        <a href="#about">Обо мне</a>
-        <a href="#skills">Навыки</a>
-        <a href="#contacts">Контакты</a>
+      <a href="#hero" class="logo">Визитка</a>
+      <nav aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="#hero">Главная</a></li>
+          <li><a href="#about">О себе</a></li>
+          <li><a href="#skills">Навыки</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
       </nav>
-      <a class="header-cta" href="#contacts">Связаться <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Открыт(а) к новым знаниям</p>
-        <h1>Привет! Я <span>Ваше имя.</span><br>Начинающий веб-разработчик.</h1>
-        <p class="hero-description">Изучаю создание современных сайтов, превращаю идеи в понятные и удобные цифровые решения.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#contacts">Мои контакты <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="#about">Узнать обо мне <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="hero-meta">
-          <div><strong>HTML</strong><span>структура</span></div>
-          <div><strong>CSS</strong><span>дизайн</span></div>
-          <div><strong>В процессе</strong><span>развитие</span></div>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="Декоративная иллюстрация с символами веб-разработки">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="code-card">
-          <div class="code-top"><i></i><i></i><i></i><span>my-profile.html</span></div>
-          <div class="code-lines">
-            <p><b class="purple">01</b> <span class="pink">&lt;html</span> <span class="blue">lang</span>=<span class="green">"ru"</span><span class="pink">&gt;</span></p>
-            <p><b>02</b> &nbsp;<span class="pink">&lt;h1&gt;</span></p>
-            <p><b>03</b> &nbsp;&nbsp;Мой путь в IT</p>
-            <p><b>04</b> &nbsp;<span class="pink">&lt;/h1&gt;</span></p>
-            <p><b>05</b> <span class="pink">&lt;/html&gt;</span></p>
-          </div>
-          <div class="code-badge"><span>✦</span> learning every day</div>
-        </div>
-        <div class="floating-tag tag-html">HTML5</div>
-        <div class="floating-tag tag-css">CSS3</div>
-      </div>
-    </section>
-
-    <section class="section about-section" id="about">
-      <div class="container section-grid">
-        <div>
-          <p class="section-kicker">01 / ЗНАКОМСТВО</p>
-          <h2>Немного <span>обо мне</span></h2>
-        </div>
-        <div class="about-content">
-          <p class="lead">Мне интересно, как устроены сайты и как с помощью кода создавать удобные интерфейсы.</p>
-          <p>Сейчас я учусь основам веб-разработки и практикуюсь в HTML и CSS. Мне нравится разбираться в новых инструментах, внимательно работать над деталями и постепенно улучшать свои проекты. В свободное время изучаю технологии, ищу вдохновение в дизайне и закрепляю знания на практике.</p>
-          <div class="about-note"><span class="note-icon">✳</span><span>Моя цель — постоянно развиваться и создавать полезные, аккуратные и доступные сайты.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section skills-section" id="skills">
+    <section id="hero" class="hero">
       <div class="container">
-        <p class="section-kicker">02 / ЧТО Я УМЕЮ</p>
-        <div class="skills-heading"><h2>Мои <span>навыки</span></h2><p>Базовые знания, которые я развиваю<br>с каждым новым проектом.</p></div>
-        <div class="skills-grid">
-          <article class="skill-card"><div class="skill-icon orange">&lt;/&gt;</div><h3>HTML5</h3><p>Семантическая разметка страниц и правильная структура контента.</p><span class="skill-level">Базовый уровень</span></article>
-          <article class="skill-card"><div class="skill-icon blue">✳</div><h3>CSS3</h3><p>Стилизация элементов, цвета, типографика и оформление блоков.</p><span class="skill-level">Базовый уровень</span></article>
-          <article class="skill-card"><div class="skill-icon violet">▣</div><h3>Адаптивность</h3><p>Компоновка страниц для комфортного просмотра на разных устройствах.</p><span class="skill-level">Изучаю</span></article>
-          <article class="skill-card"><div class="skill-icon green">⌘</div><h3>Git и GitHub</h3><p>Знакомство с контролем версий и размещением учебных проектов.</p><span class="skill-level">Изучаю</span></article>
+        <h1>Амир</h1>
+        <p class="positioning">Начинающий веб-разработчик. Делаю аккуратные и адаптивные сайты.</p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-photo">
+          <img src="c:\Users\toma1\Downloads\5262743386685385202.jpg" alt="Фотография владельца сайта-визитки">
+        </div>
+        <div class="about-text">
+          <h2>О себе</h2>
+          <p>
+            Учусь в сфере информационных технологий и развиваюсь в веб-разработке.
+            Мне нравится превращать идеи в удобные интерфейсы и следить за тем,
+            чтобы сайт одинаково хорошо выглядел на компьютере и телефоне.
+            В свободное время изучаю вёрстку, читаю документацию и практикуюсь
+            на небольших проектах. Сейчас осваиваю семантический HTML, CSS и Git.
+          </p>
         </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contacts">
-      <div class="container contact-inner">
-        <div><p class="section-kicker">03 / ОБРАТНАЯ СВЯЗЬ</p><h2>Давайте <span>общаться!</span></h2><p class="contact-copy">Есть вопрос или интересная идея? Напишите мне удобным способом.</p></div>
-        <div class="contact-list">
-          <a href="mailto:your-email@example.com"><span class="contact-symbol">@</span><span><small>ЭЛЕКТРОННАЯ ПОЧТА</small><strong>your-email@example.com</strong></span><b>↗</b></a>
-          <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer"><span class="contact-symbol">⌘</span><span><small>GITHUB</small><strong>github.com/your-username</strong></span><b>↗</b></a>
-          <a href="https://t.me/your_username" target="_blank" rel="noopener noreferrer"><span class="contact-symbol">➤</span><span><small>TELEGRAM</small><strong>@your_username</strong></span><b>↗</b></a>
-        </div>
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>Навыки</h2>
+        <ul class="skills-list">
+          <li>HTML5 и семантическая вёрстка</li>
+          <li>CSS3: Flexbox и Grid</li>
+          <li>Адаптивная вёрстка</li>
+          <li>Основы JavaScript</li>
+          <li>Git и GitHub Pages</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacts" class="contacts">
+      <div class="container">
+        <h2>Контакты</h2>
+        <ul class="contacts-list">
+          <li>Email: <a href="mailto:example@example.com">example@example.com</a></li>
+          <li>GitHub: <a href="https://github.com/tomatik02" target="_blank" rel="noopener">github.com/tomatik02</a></li>
+          <li>Telegram: <a href="https://t.me/tomatik02" target="_blank" rel="noopener">@tomatik02</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner"><a class="brand" href="#home">портфолио<span>.</span></a><p>© 2026 · Учебный сайт-визитка</p><a href="#home">Наверх ↑</a></div>
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Сайт-визитка</p>
+    </div>
   </footer>
+
 </body>
 </html>

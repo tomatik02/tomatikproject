@@ -1,1 +1,183 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:"Manrope",Arial,sans-serif;color:#172033;background:#fbfcff;line-height:1.65}.container{width:min(1120px,calc(100% - 48px));margin-inline:auto}.site-header{height:82px;border-bottom:1px solid #e9edf4;background:rgba(251,252,255,.92);position:sticky;top:0;z-index:10;backdrop-filter:blur(14px)}.header-inner,.footer-inner{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-size:21px;font-weight:800;letter-spacing:-1px;color:#172033;text-decoration:none}.brand span{color:#7057e8}.navigation{display:flex;gap:38px}.navigation a,.text-link{color:#667085;text-decoration:none;font-size:13px;font-weight:700;transition:color .2s}.navigation a:hover,.text-link:hover{color:#7057e8}.header-cta{font-size:12px;font-weight:800;text-decoration:none;color:#7057e8;border:1px solid #ded8ff;padding:10px 17px;border-radius:30px}.hero{min-height:630px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding-top:48px;padding-bottom:65px}.eyebrow,.section-kicker{font-size:10px;letter-spacing:2px;font-weight:800;color:#8a91a3}.eyebrow{display:flex;align-items:center;gap:10px}.status-dot{width:8px;height:8px;border-radius:50%;background:#55c69a;box-shadow:0 0 0 5px #e6f8f0}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.15;letter-spacing:-3px;margin:24px 0 20px;font-weight:800}.hero h1 span,h2 span{color:#7057e8}.hero-description{max-width:480px;color:#737d91;font-size:15px;line-height:1.9}.hero-actions{display:flex;align-items:center;gap:25px;margin-top:30px}.button{display:inline-flex;align-items:center;gap:15px;padding:14px 21px;border-radius:9px;text-decoration:none;font-size:12px;font-weight:800}.button-primary{background:#7057e8;color:#fff;box-shadow:0 10px 25px #7057e833}.text-link{font-size:12px}.hero-meta{display:flex;gap:34px;margin-top:54px}.hero-meta div{display:flex;flex-direction:column}.hero-meta strong{font-size:13px}.hero-meta span{font-size:10px;color:#9aa2b1}.hero-art{height:400px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid #e9e5ff;border-radius:50%;width:340px;height:340px}.orbit-two{width:420px;height:420px;border-color:#f0edff}.code-card{position:relative;z-index:1;width:min(370px,100%);background:#171d31;border-radius:16px;padding:0 24px 26px;box-shadow:0 28px 65px #242b4930;transform:rotate(-3deg)}.code-top{height:54px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #2b334b;color:#8790a8;font-size:10px}.code-top i{width:7px;height:7px;border-radius:50%;background:#ff777d}.code-top i:nth-child(2){background:#f5c46b}.code-top i:nth-child(3){background:#67d6a5}.code-top span{margin-left:12px}.code-lines{padding-top:24px;font-family:Consolas,monospace;font-size:13px;line-height:2.4;color:#d9def0}.code-lines p{margin:0}.code-lines b{color:#626d8b;font-weight:400;margin-right:15px}.purple{color:#a995ff!important}.pink{color:#ff8db4}.blue{color:#83c8ff}.green{color:#9fe2b6}.code-badge{position:absolute;right:-18px;bottom:-18px;background:#fff;border:1px solid #eeeaff;border-radius:10px;padding:10px 15px;font-size:10px;font-weight:800;box-shadow:0 10px 30px #2222}.code-badge span{color:#7057e8;margin-right:6px}.floating-tag{position:absolute;z-index:2;padding:10px 17px;background:#fff;border-radius:10px;font-size:11px;font-weight:800;box-shadow:0 10px 30px #242b4918}.tag-html{top:48px;right:35px;color:#e87845}.tag-css{bottom:42px;left:8px;color:#4988df}.section{padding:105px 0}.about-section{background:#f3f5fb}.section-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.section h2,.contact-section h2{font-size:42px;line-height:1.2;letter-spacing:-2px;margin:14px 0}.about-content .lead{font-size:21px;line-height:1.55;font-weight:700;color:#273149;margin:0 0 18px}.about-content>p:not(.lead){color:#737d91;font-size:13px;line-height:2}.about-note{display:flex;gap:14px;align-items:center;margin-top:28px;padding:17px 20px;background:#fff;border-radius:10px;color:#667085;font-size:12px}.note-icon{font-size:23px;color:#7057e8}.skills-section{background:#fff}.skills-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:35px}.skills-heading p{font-size:12px;line-height:1.8;color:#8a91a3}.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.skill-card{padding:25px 21px;border:1px solid #edf0f6;border-radius:12px;transition:transform .2s,box-shadow .2s}.skill-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #252b4910}.skill-icon{width:43px;height:43px;border-radius:11px;display:grid;place-items:center;font-size:16px;font-weight:800;margin-bottom:22px}.orange{background:#fff1e9;color:#e87943}.blue{background:#eaf3ff;color:#4a8fe5}.violet{background:#f0edff;color:#795fe6}.green{background:#e9f8f1;color:#3ca77c}.skill-card h3{font-size:15px;margin:0 0 8px}.skill-card p{font-size:11px;color:#858da0;line-height:1.8;min-height:60px}.skill-level{display:inline-block;margin-top:8px;color:#7057e8;background:#f2efff;border-radius:20px;padding:5px 9px;font-size:9px;font-weight:800}.contact-section{background:#171d31;color:#fff;padding:90px 0}.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.contact-section .section-kicker{color:#9a91d4}.contact-section h2{font-size:44px}.contact-copy{color:#a5adc1;font-size:13px;max-width:350px}.contact-list{display:flex;flex-direction:column}.contact-list>a{display:flex;align-items:center;gap:15px;padding:17px 0;border-bottom:1px solid #30384e;color:#fff;text-decoration:none}.contact-symbol{width:40px;height:40px;border-radius:10px;background:#292f48;color:#b9aaff;display:grid;place-items:center;font-weight:800}.contact-list a>span:nth-child(2){display:flex;flex-direction:column;flex:1}.contact-list small{font-size:8px;letter-spacing:1.4px;color:#8d96ad}.contact-list strong{font-size:12px;font-weight:700}.contact-list a>b{color:#9d8aff}.site-footer{height:85px;background:#111729;color:#818ba3}.footer-inner p,.footer-inner>a:last-child{font-size:10px}.footer-inner .brand{color:#fff;font-size:17px}.footer-inner>a:last-child{color:#a9b0c1;text-decoration:none}@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:75px;gap:15px}.hero-art{height:340px}.section-grid,.contact-inner{grid-template-columns:1fr;gap:30px}.skills-grid{grid-template-columns:repeat(2,1fr)}.section{padding:75px 0}.contact-inner{gap:25px}.hero h1{font-size:50px}}@media(max-width:560px){.container{width:min(100% - 36px,1120px)}.site-header{height:auto;min-height:72px}.header-inner{min-height:72px;flex-wrap:wrap;gap:8px;padding:12px 0}.navigation{order:3;width:100%;justify-content:space-between;gap:12px;padding:8px 0 2px}.navigation a{font-size:11px}.header-cta{font-size:10px;padding:8px 12px}.hero{padding-top:55px;padding-bottom:50px;min-height:0}.hero h1{font-size:39px;letter-spacing:-2px}.hero-description{font-size:13px}.hero-meta{gap:23px;margin-top:40px}.hero-art{height:300px;margin-top:10px}.code-card{width:290px;padding-inline:17px}.code-lines{font-size:10px}.orbit{width:270px;height:270px}.orbit-two{width:310px;height:310px}.tag-html{right:0;top:25px}.tag-css{left:0;bottom:25px}.section h2,.contact-section h2{font-size:34px}.about-content .lead{font-size:18px}.skills-heading{display:block}.skills-heading p{margin-top:0}.skills-grid{gap:10px}.skill-card{padding:18px 14px}.skill-card p{min-height:95px;font-size:10px}.contact-section{padding:70px 0}.contact-list strong{font-size:10px}.footer-inner{gap:10px}.footer-inner p{font-size:8px}.footer-inner>a:last-child{font-size:9px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+  color: #2e2e2e;
+  background: #f7f6f3;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Шапка */
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #e2dfd9;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2e2e2e;
+  text-decoration: none;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+.nav-list a {
+  color: #4a4a4a;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-list a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* Секции */
+section {
+  padding: 60px 0;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  font-weight: normal;
+  letter-spacing: 0.5px;
+}
+
+/* Hero */
+.hero {
+  background: #ece9e2;
+  text-align: center;
+}
+
+.positioning {
+  color: #555;
+}
+
+/* О себе с фото */
+.about-inner {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-photo {
+  flex: 0 0 220px;
+}
+
+.about-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.about-text {
+  flex: 1 1 300px;
+}
+
+/* Навыки */
+.skills-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.skills-list li {
+  background: #ffffff;
+  border: 1px solid #e2dfd9;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+/* Контакты */
+.contacts-list {
+  list-style: none;
+}
+
+.contacts-list li {
+  margin-bottom: 10px;
+}
+
+.contacts-list a {
+  color: #4a4a4a;
+  text-decoration: underline;
+}
+
+.contacts-list a:hover {
+  color: #000;
+}
+
+/* Подвал */
+.footer {
+  background: #ece9e2;
+  text-align: center;
+  padding: 24px 0;
+  font-size: 0.85rem;
+  color: #555;
+  border-top: 1px solid #dcd8cf;
+}
+
+/* Адаптивность */
+@media (max-width: 700px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .about-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-photo {
+    flex: 0 0 auto;
+    max-width: 200px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
